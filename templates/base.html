@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}{% endblock %} - {{SITE_INFO.name}}</title>
+</head>
+<body>
+     <h1>{{SITE_INFO.name}}</h1>
+    <p>{{SITE_INFO.address}}</p>
+    <p>{{SITE_INFO.phone}}</p>
+    <div id="content">{% block content %}{% endblock %}</div>
+    <div id="footer">
+        {% block footer %}
+        Copyright © 2026 {{SITE_INFO.name}}.
+        {% endblock %}
+    </div>
+</body>
+</html>
