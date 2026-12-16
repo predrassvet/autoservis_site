@@ -2,4 +2,11 @@
 {% block title %}Главная{% endblock %}
 {% block content %}
 <p>Ремонт автоматических коробок передач</p>
+{% for service in services %}
+<div>
+    <h3>{{ service.name }}</h3>
+    <p>{{ service.description }}</p>
+    <p>от {{ service.price }} ₽</p>
+</div>
+{% endfor %}
 {% endblock %}
