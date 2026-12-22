@@ -9,4 +9,11 @@
     <p>от {{ service.price }} ₽</p>
 </div>
 {% endfor %}
+<form method="post" action="/request">
+<input name="name" placeholder="Как к вам обращаться" required>
+<input name="phone" type="tel" placeholder="Телефон" required>
+<input name="car" placeholder="Машина">
+<textarea name="problem" placeholder="Проблема"></textarea>
+<button type="submit">Отправить заявку</button>
+</form>
 {% endblock %}

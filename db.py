@@ -36,10 +36,10 @@ def get_services() -> list[dict]:
         return list_services
 
 
-def add_request(name: str, phone: str, car: str, problem: str) -> None:
+def add_request(name: str, phone: str, car: str | None, problem: str | None) -> None:
     with get_connection() as conn:
         cur = conn.cursor()
         cur.execute(
-            """INSERT INTO request (name, phone, car, problem) VALUES (%s. %s, %s, %s)""",
+            """INSERT INTO requests (name, phone, car, problem) VALUES (%s, %s, %s, %s)""",
             (name, phone, car, problem),
         )
